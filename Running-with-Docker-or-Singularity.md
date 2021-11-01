@@ -27,7 +27,7 @@ The mapping workflow of dockstore-cgpmap can be run outside of Dockstore as a na
 
 `[file(s)]` can refer to a list of bam/cram files or wildcards (eg. *.bam)
 
-## Example Docker command
+# Example Docker command
 
 ```
 export CGPMAP_VER="X.X.X"
@@ -45,7 +45,7 @@ docker run \
 		/data/\*.bam
 ```
 
-### Example Singularity command
+# Example Singularity command
 
 ```
 export CGPMAP_VER="X.X.X"
