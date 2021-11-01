@@ -2,8 +2,8 @@ The mapping workflow of dockstore-cgpmap can be ran outside of Dockstore as a na
                                                                                               
 | Required |||
 | --- | --- | --- | 
-| -reference | -r | Path to core reference tar.gz OR base directory of unpacked reference files |
-| -bwa_idx | -i | Path to bwa index tar.gz OR base directory of unpacked reference files |
+| -reference | -r | Path to core reference tar.gz OR base directory of unpacked reference files (see [here](https://github.com/cancerit/dockstore-cgpmap/wiki/Reference-files) |
+| -bwa_idx | -i | Path to bwa index tar.gz OR base directory of unpacked reference files (see [here](https://github.com/cancerit/dockstore-cgpmap/wiki/Reference-files) |
 | -sample | -s | Sample name to be applied to output file. |
 
 | Optional |||
