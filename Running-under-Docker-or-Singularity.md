@@ -63,4 +63,5 @@ singularity exec \
 		/data/\*.bam
 ```
 
-By default results are written to the home directory of the container so ensure you bind a large volume and set the `--home` variable, or alternatively set an alternative output directory with the `-outdir` option.
+By default results are written to the home directory of the container so ensure you bind a large volume and set the `--home` variable.
+Alternatively set an alternative output directory with the `-outdir` option.
