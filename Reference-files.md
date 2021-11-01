@@ -1,4 +1,4 @@
-dockstore-cgpmap requires a reference file (`genome.fa`) and it's corresponding index files (`genome.fa.alt`, `genome.fa.amb`, `genome.fa.ann`, `genome.fa.bwt`, `genome.fa.bwt`.2bit.64, `genome.fa.pac`, `genome.fa.sa`).
+dockstore-cgpmap requires a reference file (`genome.fa`) and it's corresponding index files (`genome.fa.alt`, `genome.fa.amb`, `genome.fa.ann`, `genome.fa.bwt`, `genome.fa.bwt.2bit.64`, `genome.fa.pac`, `genome.fa.sa`).
 
 If you are planning to run dockstore-cgpmap with [Bwa-mem2](https://github.com/bwa-mem2/bwa-mem2), you will also require the additonal reference files `genome.fa.bwt.2bit.64` and `genome.fa.0123`.
 
