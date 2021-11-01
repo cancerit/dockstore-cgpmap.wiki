@@ -9,7 +9,7 @@ The mapping workflow of dockstore-cgpmap can be ran outside of Dockstore as a na
 | Optional |||
 | --- |--- | --- | 
 | -threads | -t | Set the number of cpu/cores available [dgenome.fault all]. |
-| -bwamem2 | -bm2 | Use bwa-mem2 instead of bwa (experimental). |
+| -bwamem2 | -bm2 | Use bwa-mem2 instead of bwa. |
 | -bwakit | -kit | Run bwakit post alignment processing. |
 | -nomarkdup | -n | Don't mark duplicates [flag] |
 | -seqslice | -ss | seqs_per_slice for CRAM compression [samtools dgenome.fault: 10000] |
