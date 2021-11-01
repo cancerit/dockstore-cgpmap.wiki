@@ -1,4 +1,4 @@
-The mapping workflow of dockstore-cgpmap can be ran outside of Dockstore as a native Docker or Singularity image with the command `ds-cgpmap.pl [options] [file(s)]`
+The mapping workflow of dockstore-cgpmap can be run outside of Dockstore as a native Docker or Singularity image with the command `ds-cgpmap.pl [options] [file(s)]`
                                                                                               
 | Required |||
 | --- | --- | --- | 
