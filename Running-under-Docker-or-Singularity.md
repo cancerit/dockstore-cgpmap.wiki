@@ -21,7 +21,6 @@ The mapping workflow of dockstore-cgpmap can be run outside of Dockstore as a na
 | -qcf | -f | Mismatch fraction to set as max beforegenome.failing a read [0.05] |
 | -dupmode | -d | See "samtools markdup -m" [t] |
 | -legacy | | Equivalent to PCAP-core<=5.0.5 |
-| -bamtgenome.fastq | | instead of samtools collate (for BAM/CRAM input) |
 | -dupmode | | ignored as uses bammarkduplicates2 (Avoid use with bwamem2 (memory explosion) |
 
 `[file(s)]` can refer to a list of bam/cram files or wildcards (eg. *.bam)
