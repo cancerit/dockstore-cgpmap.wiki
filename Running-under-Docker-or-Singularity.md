@@ -1,4 +1,6 @@
 The mapping workflow of dockstore-cgpmap can be run outside of Dockstore as a native Docker or Singularity image with the command `ds-cgpmap.pl [options] [file(s)]`
+
+### Parameters
                                                                                               
 | **Required** |||
 | --- | --- | --- |
@@ -25,7 +27,7 @@ The mapping workflow of dockstore-cgpmap can be run outside of Dockstore as a na
 
 `[file(s)]` can refer to a list of bam/cram files or wildcards (eg. *.bam)
 
-### Example use case under Docker:
+### Example use case under Docker
 
 ```
 export CGPMAP_VER="X.X.X"
@@ -43,7 +45,7 @@ docker run \
 		/data/\*.bam
 ```
 
-### Example use case under Singularity:
+### Example use case under Singularity
 
 ```
 export CGPMAP_VER="X.X.X"
