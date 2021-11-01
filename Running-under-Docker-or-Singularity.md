@@ -5,7 +5,9 @@ The mapping workflow of dockstore-cgpmap can be run outside of Dockstore as a na
 | -reference | -r | Path to core reference tar.gz OR base directory of unpacked reference files (see [here](https://github.com/cancerit/dockstore-cgpmap/wiki/Reference-files)) |
 | -bwa_idx | -i | Path to bwa index tar.gz OR base directory of unpacked reference files (see [here](https://github.com/cancerit/dockstore-cgpmap/wiki/Reference-files)) |
 | -sample | -s | Sample name to be applied to output file. |
+
 | **Optional** |||
+| --- | --- | --- |
 | -threads | -t | Set the number of cpu/cores available [dgenome.fault all]. |
 | -bwamem2 | -bm2 | Use bwa-mem2 instead of bwa. |
 | -bwakit | -kit | Run bwakit post alignment processing. |
