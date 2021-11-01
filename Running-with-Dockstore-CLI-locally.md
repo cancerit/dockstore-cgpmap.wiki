@@ -35,7 +35,7 @@ pip3 install -r requirements.txt
 
 ## Generate a local JSON parameter file
 
-Copy one of the example .json files in [examples/cgpmap](https://github.com/cancerit/dockstore-cgpmap/tree/develop/examples/cgpmap), replacing the "reference", "bwa_idx" and "seq_in" with the paths to local files. You can also change other parameters (for a full list of parameters, see here).
+Copy one of the example .json files in [examples/cgpmap](https://github.com/cancerit/dockstore-cgpmap/tree/develop/examples/cgpmap), replacing the "reference", "bwa_idx" and "seq_in" with the paths to local files. You can also change other parameters (for a full list of parameters, see [here](https://github.com/cancerit/dockstore-cgpmap/wiki/Running-with-Docker-or-Singularity)).
 
 ```
 {
