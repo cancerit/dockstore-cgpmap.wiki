@@ -1,4 +1,4 @@
-dockstore-cgpmap can be run with the Dockstore CLI locally for testing purposes. 
+dockstore-cgpmap can be run with the Dockstore CLI locally for testing purposes.
 
 ## Requirements
 
@@ -33,7 +33,13 @@ curl -o requirements.txt "https://dockstore.org/api/metadata/runner_dependencies
 pip3 install -r requirements.txt
 ```
 
-## Generating a local JSON parameter file
+## Running with Dockstore CLI
+
+Clone the dockstore-cgpmap repository.
+
+To run dockstore-cgpmap with Dockstore, you need a CWL Tool definition file (.cwl) and a json parameter file.
+
+The [cwls directory](https://github.com/cancerit/dockstore-cgpmap/tree/develop/cwls) contains multiple CWL Tool definition files. 
 
 Copy one of the example .json files in [examples/cgpmap](https://github.com/cancerit/dockstore-cgpmap/tree/develop/examples/cgpmap), replacing the "reference", "bwa_idx" and "seq_in" with the paths to local files. Other parameters may also be changed.(for a full list of parameters, see [here](https://github.com/cancerit/dockstore-cgpmap/wiki/Running-with-Docker-or-Singularity)).
 
@@ -68,12 +74,4 @@ The final json file should look like below:
     "class": "File"
   }
 }
-```
-
-## Running with Dockstore CLI
-
-Clone the cgpmap-dockstore repository, then run:
-
-```
-dockstore tool launch --local-entry /path/to/cgpmap-docstore/Dockstore.cwl --json /path/to/config.json
 ```
